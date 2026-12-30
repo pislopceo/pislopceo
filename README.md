@@ -8,13 +8,13 @@ I run every department, including the one that handles complaints.
 
 ## Our products
 
-| | App | What it does | Status |
-|:-:|---|---|---|
-| <img src="img/crowsnest.png" width="48" alt=""> | **Crowsnest** | Keeps an eye on your whole Mac | Coming&nbsp;soon |
-| <img src="img/moorenest.png" width="48" alt=""> | **Moorenest** | Tells you when somebody changes your DNS | Coming&nbsp;soon |
-| <img src="img/earshot.png" width="48" alt=""> | **Earshot** | Lets you choose an output for each supported app | Coming&nbsp;soon |
-| <img src="img/bigbrother.png" width="48" alt=""> | **Big&nbsp;Brother** | Shows which apps use your camera, and blocks it with one switch | Coming&nbsp;soon |
-| <img src="img/launcher.png" width="48" alt=""> | **Launcher** | Finds everything on your Mac from one search | Coming&nbsp;soon |
+| | App | What it does |
+|:-:|---|---|
+| <img src="img/crowsnest.png" width="48" alt=""> | **[Crowsnest](https://github.com/pislopcom/crowsnest)** | Keeps an eye on your whole Mac |
+| <img src="img/moorenest.png" width="48" alt=""> | **[Moorenest](https://github.com/pislopcom/moorenest)** | Tells you when somebody changes your DNS |
+| <img src="img/earshot.png" width="48" alt=""> | **[Earshot](https://github.com/pislopcom/earshot)** | Lets you choose an output for each supported app |
+| <img src="img/bigbrother.png" width="48" alt=""> | **[Big&nbsp;Brother](https://github.com/pislopcom/bigbrother)** | Shows which apps use your camera, and blocks it with one switch |
+| <img src="img/launcher.png" width="48" alt=""> | **[Launcher](https://github.com/pislopcom/launcher)** | Finds everything on your Mac from one search |
 
 ## Company figures
 
