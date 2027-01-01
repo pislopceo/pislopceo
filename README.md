@@ -2,11 +2,13 @@
 
 # A message from the CEO
 
-Welcome to PiSlop. We make free Mac apps. They are 100% open source and 100% slop, and that is a promise.
+Welcome to PiSlop. We make free Mac apps, and two of them have escaped to Linux. They are 100% open source and 100% slop, and that is a promise.
 
 I run every department, including the one that handles complaints.
 
 **Our products:** [Crowsnest](https://github.com/pislopcom/crowsnest) · [Moorenest](https://github.com/pislopcom/moorenest) · [Earshot](https://github.com/pislopcom/earshot) · [Big Brother](https://github.com/pislopcom/bigbrother) · [Launcher](https://github.com/pislopcom/launcher)
+
+**Seen on Linux:** [Crowsnest](https://github.com/pislopcom/crowsnest/tree/main/linux) · [Launcher](https://github.com/pislopcom/launcher/tree/main/linux), only its window list
 
 ## Company figures
 
